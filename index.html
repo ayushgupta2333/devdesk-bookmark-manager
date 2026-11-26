@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A local bookmark manager for useful development links.">
+<title>DevDesk Bookmark Manager</title><link rel="stylesheet" href="style.css">
+</head>
+<body><main class="app">
+<header><p class="eyebrow">YOUR PERSONAL LINK LIBRARY</p><h1>Dev<span>Desk</span></h1><p class="subtitle">Keep useful resources close at hand.</p></header>
+<section class="panel"><h2>Add a bookmark</h2><form id="bookmarkForm">
+<label>Website name<input id="name" maxlength="60" placeholder="e.g. MDN Web Docs" required></label>
+<label>Website URL<input id="url" type="url" placeholder="https://developer.mozilla.org" required></label>
+<label>Category<select id="category"><option>Documentation</option><option>Learning</option><option>Tools</option><option>Community</option><option>Other</option></select></label>
+<button type="submit">＋ Save bookmark</button></form></section>
+<section class="panel"><div class="toolbar"><h2>Your bookmarks</h2><input id="search" type="search" placeholder="Search bookmarks..." aria-label="Search bookmarks"></div>
+<div id="filters" class="filters"></div><ul id="bookmarkList"></ul><p id="empty" class="empty">No bookmarks yet. Add your first link above.</p></section>
+<footer>DevDesk · Stored privately in this browser</footer></main><script src="app.js"></script></body></html>
